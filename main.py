@@ -1,6 +1,6 @@
 from config import validate_environments
-from ingest import ingest_document
-from chat import chat
+from src.ingest import ingest_document
+from src.chat import chat
 
 validate_environments()
 
@@ -18,7 +18,7 @@ def main():
             result = chat(user_question=question)
             print(f"Chat Response:\n {result}")
     except KeyboardInterrupt:
-        print("\Finishing...")
+        print("\\Finishing...")
         return
 
 if __name__ == "__main__":

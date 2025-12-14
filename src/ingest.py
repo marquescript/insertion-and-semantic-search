@@ -9,8 +9,8 @@ from langchain_core.documents import Document
 from langchain_postgres import PGVector
 
 def ingest_document(filename: str) -> None:
-    current_dir = Path(__file__).parent
-    pdf_path = current_dir / filename
+    project_root = Path(__file__).parent.parent
+    pdf_path = project_root / filename
 
     docs = PyPDFLoader(str(pdf_path)).load()
 
